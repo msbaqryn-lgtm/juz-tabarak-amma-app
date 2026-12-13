@@ -1,0 +1,10 @@
+node_modules/
+android/
+dist/
+raw/
+app/audio/
+*.zip
+part_*.js
+fetch_data.*
+recitations_raw.js
+.DS_Store

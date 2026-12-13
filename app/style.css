@@ -1,0 +1,97 @@
+﻿:root{--bg:#fff8e7;--card:#fff;--main:#1f8a70;--main2:#14634f;--acc:#f4a300;--bad:#d62828;--ok:#2a9d3f;--txt:#2b2b2b}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Cairo","Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+header{background:linear-gradient(135deg,var(--main),var(--main2));color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header h1{margin:0;font-size:1.5rem;flex:1}
+button,select{font:inherit;border-radius:12px;border:2px solid var(--main);padding:6px 14px;background:#fff;color:var(--main2);cursor:pointer}
+button.primary{background:var(--main);color:#fff}
+button.warn{background:var(--acc);border-color:var(--acc);color:#222}
+button:hover{filter:brightness(.95)}
+main{max-width:980px;margin:auto;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.surah{background:var(--card);border-radius:18px;padding:14px;text-align:center;cursor:pointer;box-shadow:0 2px 6px #0002;border:3px solid transparent}
+.surah:hover{border-color:var(--acc)}
+.surah .num{display:inline-block;width:34px;height:34px;line-height:34px;border-radius:50%;background:var(--acc);font-weight:700}
+.surah .nm{font-size:1.5rem;font-family:"Amiri","Traditional Arabic",serif;margin-top:6px}
+.surah small{color:#777}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fff;border-radius:16px;padding:10px;margin-bottom:12px;box-shadow:0 2px 6px #0002}
+.bar label{display:flex;gap:4px;align-items:center}
+.ayah{background:var(--card);border-radius:18px;padding:14px 18px;margin-bottom:12px;box-shadow:0 2px 6px #0002;border-right:8px solid var(--main)}
+.ayah.playing{border-right-color:var(--acc);background:#fffbe9}
+.text{font-family:"KFGQPC Uthmanic Script HAFS","Amiri Quran","Amiri","Traditional Arabic",serif;font-size:2.1rem;line-height:2.4;text-align:right}
+.num-badge{display:inline-block;min-width:34px;text-align:center;border:2px solid var(--acc);border-radius:50%;font-size:1rem;margin-inline-start:6px;font-family:sans-serif}
+.w{cursor:pointer;border-radius:8px;padding:0 3px}
+.w.hidden{background:#ddd;color:transparent;text-shadow:none;user-select:none}
+.w.ok{background:#d8f5dc}
+.w.bad{background:#ffd6d6;outline:2px solid var(--bad)}
+.w.miss{background:#fff0b3;outline:2px dashed var(--acc)}
+.actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.actions button{font-size:.9rem;padding:4px 10px}
+.panel{margin-top:10px;padding:10px;border-radius:12px;background:#f1faf7;font-size:1rem}
+.panel.err{background:#fff1f1}
+.chip{display:inline-block;border-radius:10px;padding:1px 10px;margin:2px;color:#fff;font-size:.85rem}
+.legend{display:flex;flex-wrap:wrap;gap:6px;background:#fff;border-radius:16px;padding:10px;margin-bottom:12px}
+textarea{width:100%;font-family:"Amiri",serif;font-size:1.6rem;border-radius:12px;border:2px solid var(--main);padding:8px;direction:rtl}
+.score{font-size:1.2rem;font-weight:700}
+.err-item{margin:4px 0}
+.err-item b{font-family:"Amiri",serif;font-size:1.3rem}
+.tag{font-size:.75rem;background:var(--bad);color:#fff;border-radius:8px;padding:0 6px;margin-inline-start:4px}
+.tag.s{background:var(--acc);color:#222}
+.tag.g{background:#6a4c93}
+footer{text-align:center;color:#777;padding:20px;font-size:.85rem}
+/* tajweed colors */
+body.tj tajweed.ham_wasl,body.tj tajweed.slnt,body.tj tajweed.laam_shamsiyah{color:#aaa}
+body.tj tajweed.madda_normal{color:#c06a00}
+body.tj tajweed.madda_permissible{color:#e07b00}
+body.tj tajweed.madda_necessary,body.tj tajweed.madda_obligatory{color:#b00020}
+body.tj tajweed.qalaqah{color:#0077cc}
+body.tj tajweed.ikhfa_shafawi,body.tj tajweed.ikhfa{color:#9c27b0}
+body.tj tajweed.idgham_shafawi,body.tj tajweed.idgham_ghunnah,body.tj tajweed.idgham_wo_ghunnah,body.tj tajweed.idgham_mutajanisayn,body.tj tajweed.idgham_mutaqaribain{color:#2a7f2a}
+body.tj tajweed.iqlab{color:#00a0a0}
+body.tj tajweed.ghunnah{color:#ff2d8a}
+
+.w.hidden,.w.hidden *{color:transparent!important}
+
+/* ===== صفحة المصحف المزخرفة ===== */
+:root{--fs:2.1rem;--gold:#b8892b;--gold2:#e8c766;--green:#0f5c4a;--paper:#fffaf0}
+body{background:radial-gradient(circle at 50% 0,#f6ecd2,#e9dcb8)}
+.toolbar{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:#fffdf6ee;backdrop-filter:blur(6px);border-bottom:2px solid var(--gold);padding:8px 10px;border-radius:0 0 16px 16px;box-shadow:0 3px 10px #0002}
+.toolbar button,.toolbar select{padding:4px 10px;font-size:.9rem}
+.toolbar label{font-size:.9rem;display:flex;gap:3px;align-items:center}
+.mushaf{max-width:760px;margin:18px auto}
+.page{background:var(--paper);border:3px solid var(--green);border-radius:14px;padding:8px;box-shadow:0 8px 30px #0004,inset 0 0 60px #e8c76655}
+.frame-in{border:2px solid var(--gold);outline:2px solid var(--green);outline-offset:-8px;border-radius:8px;padding:22px 20px 18px;background:
+ radial-gradient(circle at 0 0,#e8c76633 0 40px,transparent 41px),radial-gradient(circle at 100% 0,#e8c76633 0 40px,transparent 41px),
+ radial-gradient(circle at 0 100%,#e8c76633 0 40px,transparent 41px),radial-gradient(circle at 100% 100%,#e8c76633 0 40px,transparent 41px)}
+.banner{text-align:center;margin:0 auto 10px;padding:8px 20px;border:3px double var(--gold);border-radius:40px/28px;background:linear-gradient(180deg,#14755e,#0c4a3c);color:#ffe9a6;max-width:420px;box-shadow:0 0 14px #e8c76688}
+.banner .sname{font-family:"Amiri Quran","Amiri",serif;font-size:2rem;margin:0 10px}
+.banner .orn{color:var(--gold2);font-size:1.4rem}
+.sinfo{font-size:.85rem;color:#fff3c4}
+.bism{text-align:center;font-family:"Amiri Quran","Amiri",serif;font-size:calc(var(--fs)*.95);margin:6px 0 10px;color:#222}
+.flow{font-family:"Amiri Quran","KFGQPC Uthmanic Script HAFS","Amiri",serif;font-size:var(--fs);line-height:2.5;text-align:justify;text-align-last:center;text-justify:inter-word;color:#111}
+.ay{cursor:pointer;border-radius:10px;padding:2px 0;transition:background .25s,box-shadow .25s}
+.ay:hover{background:#e8c76622}
+.ay.sel{background:#d7efe6;box-shadow:0 0 0 2px #1f8a70 inset}
+.ay.playing{background:radial-gradient(ellipse at center,#fff2b3,#ffe27a 70%);box-shadow:0 0 18px 4px #ffd24d,0 0 40px 8px #ffd24d66;border-radius:12px}
+.ay.memo .num-badge{background:#ffe9a6;border-color:var(--green)}
+.num-badge{display:inline-block;min-width:1.6em;height:1.6em;line-height:1.5em;text-align:center;border:2px solid var(--gold);border-radius:50%;font-size:.55em;font-family:"Amiri",sans-serif;color:var(--green);background:#fff;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--gold2);margin:0 4px;vertical-align:middle}
+.legend{margin-top:14px;border-top:1px dashed var(--gold);background:transparent;justify-content:center;padding-top:10px}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:30;transform:translateY(105%);transition:transform .25s;max-height:70vh;overflow:auto}
+.sheet.open{transform:none}
+.sheet-in{max-width:760px;margin:auto;background:#fff;border:3px solid var(--green);border-bottom:0;border-radius:20px 20px 0 0;padding:12px 16px 18px;box-shadow:0 -6px 24px #0005}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.sheet .actions button{font-size:.95rem}
+body.night{background:#0b1a16;color:#eee}
+body.night .page{background:#101f1b;border-color:var(--gold);box-shadow:0 0 40px #e8c76633}
+body.night .flow,body.night .bism{color:#f4ecd0}
+body.night .frame-in{background:none}
+body.night .ay.playing{background:radial-gradient(ellipse at center,#6b5410,#3c2f08 70%);box-shadow:0 0 22px 5px #e8c766aa;color:#fff3c4}
+body.night .ay.sel{background:#16473a}
+body.night .num-badge{background:#101f1b;color:var(--gold2)}
+body.night .legend{background:transparent}
+.w.hidden,.w.hidden *{color:transparent!important}
+
+#kidsChip{display:none;position:fixed;bottom:14px;left:14px;z-index:40;background:#0f5c4a;color:#ffe9a6;padding:8px 16px;border-radius:20px;box-shadow:0 4px 14px #0006;font-weight:700}
+
+.bism.playing{background:radial-gradient(ellipse at center,#fff2b3,#ffe27a 70%);box-shadow:0 0 18px 4px #ffd24d;border-radius:12px}
+body.night .bism.playing{background:#3c2f08;color:#fff3c4}

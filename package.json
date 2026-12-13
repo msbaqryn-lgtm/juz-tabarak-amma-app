@@ -1,0 +1,21 @@
+{
+  "name": "juz-amma-kids",
+  "version": "1.0.0",
+  "private": true,
+  "description": "مصحف جزء تبارك وعمّ للأطفال — تطبيق Android عبر Capacitor",
+  "scripts": {
+    "audio": "node scripts/fetch-audio.mjs",
+    "android:add": "cap add android && node scripts/patch-android.mjs",
+    "android:sync": "cap sync android",
+    "android:apk": "cd android && gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor-community/speech-recognition": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1"
+  },
+  "engines": { "node": ">=22" }
+}

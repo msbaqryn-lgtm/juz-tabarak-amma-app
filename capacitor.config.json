@@ -1,0 +1,11 @@
+{
+  "appId": "com.juzamma.kids",
+  "appName": "جزء تبارك وعمّ",
+  "webDir": "app",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
